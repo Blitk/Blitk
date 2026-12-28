@@ -64,11 +64,30 @@ Busco evoluir por meio de projetos práticos, explorando desde aplicações back
 
 ## 🚀 Featured Projects
 
+### [MinDev-Autonomous](https://github.com/Blitk/MinDev-Autonomous)
+
+**Python · FastAPI · Google Gemini · HTML · CSS · JavaScript**
+
+Agente autônomo de desenvolvimento assistido por IA, capaz de planejar tarefas, inspecionar projetos, criar, editar, excluir, renomear e revisar arquivos. Possui autonomia restrita ao workspace autorizado pelo usuário, com mecanismos de proteção contra acesso não autorizado ao sistema de arquivos.
+
+
 ### [SentinelOps](https://github.com/Blitk/SentinelOps)
 
 **Java · Python · Spring Boot · Redis · PostgreSQL**
 
 Mini SIEM experimental para ingestão de logs, processamento de eventos de segurança e detecção de atividades suspeitas.
+
+### VemKa (Privado)
+
+**Java 21 · Spring Boot · PostgreSQL · Maven · Flyway**
+
+SaaS multi\-tenant de agendamento para pequenos negócios, como barbearias, salões de beleza e estúdios de tatuagem\. Backend com gerenciamento de clientes, profissionais, serviços, disponibilidade, horários e agendamentos, além de autenticação e isolamento entre estabelecimentos\.
+
+### MinAI
+
+**Python 3.12+ · FastAPI · Google Gemini · Pydantic · HTML · CSS · JavaScript**
+
+Aplicação web minimalista de sumarização de textos utilizando inteligência artificial generativa. Integra a API do Google Gemini para transformar conteúdos extensos em resumos claros e objetivos de até cinco linhas, com validação de entradas e processamento seguro da chave de API no backend.
 
 ### [ProductCatalog API](https://github.com/Blitk/ProductCatalog-API)
 
