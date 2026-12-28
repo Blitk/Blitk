@@ -1,10 +1,12 @@
 # Raphael Rodrigues Oliveira
 
-### Backend Developer | Java & Python | C/C++ | Linux | Cybersecurity
+### Backend Developer | Java & Python | AI Integration | C/C++ | Linux | Cybersecurity
 
-Desenvolvedor focado em **Backend com Java e Python**, construção de APIs REST e desenvolvimento de ferramentas. Tenho interesse em programação de baixo nível com C/C++, sistemas Linux e segurança ofensiva, especialmente Pentesting.
+Desenvolvedor com foco em Backend Java e Python, construção de APIs REST, integração de inteligência artificial e desenvolvimento de ferramentas e aplicações. Experiência prática em projetos com Spring Boot, FastAPI, PostgreSQL, SQLite e integração com serviços de IA generativa.
 
-Busco evoluir por meio de projetos práticos, explorando desde aplicações backend até o funcionamento interno de sistemas e ferramentas de segurança.
+Também exploro programação de baixo nível com C/C++, sistemas Linux e segurança da informação, com interesse em desenvolvimento de ferramentas para Red Team, Blue Team e Pentesting.
+
+Meu objetivo é construir soluções de software eficientes, explorar novas tecnologias e compreender profundamente o funcionamento dos sistemas, unindo engenharia de software, automação e inteligência artificial.
 
 ---
 
