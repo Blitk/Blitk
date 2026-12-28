@@ -85,7 +85,7 @@ Mini SIEM experimental para ingestão de logs, processamento de eventos de segur
 
 SaaS multi\-tenant de agendamento para pequenos negócios, como barbearias, salões de beleza e estúdios de tatuagem\. Backend com gerenciamento de clientes, profissionais, serviços, disponibilidade, horários e agendamentos, além de autenticação e isolamento entre estabelecimentos\.
 
-### MinAI
+### [MinAI](https://github.com/Blitk/MinAI)
 
 **Python 3.12+ · FastAPI · Google Gemini · Pydantic · HTML · CSS · JavaScript**
 
